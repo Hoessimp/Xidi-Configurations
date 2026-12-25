@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img" aria-labelledby="title">
+  <title id="title">Xbox Controller Map</title>
+  <style>
+    text{font-family:'Segoe UI',Arial,sans-serif;fill:#192c42}.heading{font-size:34px;font-weight:700;text-anchor:middle}.label{font-size:17px;font-weight:650}.detail{font-size:14px;fill:#455d73}.key{fill:#087569}.extra{fill:#6947a1}.pad{font-size:15px;font-weight:700;text-anchor:middle;dominant-baseline:middle;fill:#fff}.small{font-size:10px}.card{fill:#fff;stroke:#cdd9e6}.wire{fill:none;stroke:#667f96;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  </style>
+  <rect width="1080" height="540" fill="#edf3f8"/>
+  <text x="540" y="56" class="heading">Xbox Controller Map</text>
+  <g stroke="#5d7691" stroke-width="2">
+    <rect x="353" y="119" width="101" height="59" rx="16" fill="#1a2c40"/>
+    <rect x="626" y="119" width="101" height="59" rx="16" fill="#1a2c40"/>
+    <path d="M423 157H657C703 150 740 164 756 199C774 238 803 321 795 359C789 389 760 399 732 386C710 375 692 341 674 322C660 308 650 306 624 306H456C430 306 420 308 406 322C388 341 370 375 348 386C320 399 291 389 285 359C277 321 306 238 324 199C340 164 377 150 423 157Z" fill="#273e55"/>
+    <circle cx="382" cy="231" r="34" fill="#17293c"/><circle cx="382" cy="231" r="23" fill="#40596f"/>
+    <circle cx="467" cy="284" r="31" fill="#17293c"/>
+    <path d="M460 261h14v16h16v14h-16v16h-14v-16h-16v-14h16Z" fill="#597087"/>
+    <circle cx="610" cy="284" r="30" fill="#17293c"/><circle cx="610" cy="284" r="20" fill="#40596f"/>
+    <circle cx="540" cy="190" r="15" fill="#182b3e"/>
+    <rect x="491" y="222" width="42" height="23" rx="10" fill="#192c40"/>
+    <rect x="547" y="222" width="42" height="23" rx="10" fill="#192c40"/>
+    <circle cx="712" cy="198" r="15" fill="#86601e"/><circle cx="683" cy="227" r="15" fill="#225a85"/>
+    <circle cx="741" cy="227" r="15" fill="#863e54"/><circle cx="712" cy="256" r="15" fill="#26705b"/>
+  </g>
+  <g class="wire">
+    <path d="M270 130H353 M270 199H324L370 175 M270 267H315L349 243 M270 334H413L445 304"/>
+    <path d="M810 130H727 M810 199H756L710 175 M810 267H780L754 233 M810 334H775L724 267"/>
+    <path d="M500 245V385L427 422 M581 245V385L645 422"/>
+  </g>
+  <g>
+    <text x="403" y="136" class="pad">LT</text><text x="677" y="136" class="pad">RT</text>
+    <text x="386" y="174" class="pad">LB</text><text x="694" y="174" class="pad">RB</text>
+    <text x="512" y="234" class="pad small">VIEW</text><text x="568" y="234" class="pad small">MENU</text>
+    <text x="712" y="199" class="pad">Y</text><text x="683" y="228" class="pad">X</text>
+    <text x="741" y="228" class="pad">B</text><text x="712" y="257" class="pad">A</text>
+  </g>
+  <g>
+    <rect x="25" y="100" width="245" height="60" rx="11" class="card"/><text x="39" y="125" class="label"><tspan class="key">LT</tspan> · Fast-forward Dialogue</text><text x="39" y="147" class="detail">Hold · Left Ctrl</text>
+    <rect x="25" y="168" width="245" height="60" rx="11" class="card"/><text x="39" y="193" class="label"><tspan class="key">LB</tspan> · Previous Page</text><text x="39" y="215" class="detail">Button 7 → L</text>
+    <rect x="25" y="236" width="245" height="60" rx="11" class="card"/><text x="39" y="272" class="label">Left Stick · Move / Select</text>
+    <rect x="25" y="304" width="245" height="60" rx="11" class="card"/><text x="39" y="340" class="label">D-pad · Move / Select</text>
+    <rect x="810" y="100" width="245" height="60" rx="11" class="card"/><text x="824" y="125" class="label"><tspan class="key">RT</tspan> · Hold to Run</text><text x="824" y="147" class="detail">Button 1 → A</text>
+    <rect x="810" y="168" width="245" height="60" rx="11" class="card"/><text x="824" y="193" class="label"><tspan class="key">RB</tspan> · Next Page</text><text x="824" y="215" class="detail">Button 8 → R</text>
+    <rect x="810" y="236" width="245" height="60" rx="11" class="card"/><text x="824" y="261" class="label"><tspan class="key">B</tspan> · Back / Menu</text><text x="824" y="283" class="detail">Button 2 → B</text>
+    <rect x="810" y="304" width="245" height="60" rx="11" class="card"/><text x="824" y="329" class="label"><tspan class="key">A</tspan> · Confirm / Interact</text><text x="824" y="351" class="detail">Button 3 → C</text>
+    <rect x="810" y="372" width="245" height="70" rx="11" class="card"/><text x="824" y="399" class="detail"><tspan class="extra" font-weight="700">X</tspan> · Button 6 → Game Key Z</text><text x="824" y="422" class="detail"><tspan class="extra" font-weight="700">Y</tspan> · Button 4 → Game Key X</text>
+    <rect x="269" y="422" width="260" height="68" rx="11" class="card"/><text x="285" y="450" class="label extra">Back / View</text><text x="285" y="474" class="detail">Button 5 → Game Key Y</text>
+    <rect x="551" y="422" width="245" height="68" rx="11" class="card"/><text x="567" y="450" class="label"><tspan class="key">Start</tspan> · Open Menu / Back</text><text x="567" y="474" class="detail">Button 2 → B</text>
+  </g>
+</svg>
